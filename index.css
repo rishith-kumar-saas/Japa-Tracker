@@ -1,0 +1,79 @@
+body {
+    /* Removes the image and sets a peaceful, dark charcoal background */
+    background: #1a1a1a; 
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+.container {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 320px;
+}
+
+h1 {
+    font-size: 22px;
+    color: #4a2c11;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 72px;
+    margin: 10px 0;
+    color: #111;
+}
+
+.btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Adds space between the two buttons */
+    margin-bottom: 20px;
+}
+
+button {
+    border: none;
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.1s ease, filter 0.2s ease;
+    width: 100%;
+}
+
+button:hover {
+    filter: brightness(1.1);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+#increment-btn {
+    background: #e67e22; /* Deep orange */
+}
+
+/* Saffron styling for the reset button */
+#reset-btn {
+    background: #ff9933; /* Saffron color */
+}
+
+#rounds-el {
+    font-weight: bold;
+    color: #555;
+    font-size: 16px;
+    margin-top: 15px;
+    border-top: 1px solid #ddd;
+    padding-top: 15px;
+}
